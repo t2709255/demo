@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>與我「河」關？｜第八屆廣達游智盃・台北水系探索基地</title>
+    <!-- 載入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 載入 Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- 載入 Font Awesome 圖示庫 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans TC"', '"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        ocean: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        },
+                        canal: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            200: '#a7f3d0',
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
+                        },
+                        sun: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #f8faf6;
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .detective-card {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .detective-card:hover {
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-sun-300 selection:text-slate-900">
+
+    <!-- 頂部快速導覽列 -->
+    <nav class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-ocean-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-ocean-500 to-canal-500 flex items-center justify-center text-white shadow-md">
+                    <i class="fa-solid fa-compass text-xl"></i>
+                </div>
+                <div>
+                    <span class="text-xs font-bold text-ocean-600 block tracking-wider">第八屆（116年）廣達游智盃</span>
+                    <span class="font-black text-base sm:text-lg text-slate-800">與我「河」關？台北水系探索基地</span>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-2">
+                <a href="#mission" class="px-3 py-2 rounded-xl text-sm font-bold text-slate-600 hover:bg-ocean-50 hover:text-ocean-600 transition">競賽資訊</a>
+                <a href="#rivers" class="px-3 py-2 rounded-xl text-sm font-bold text-slate-600 hover:bg-ocean-50 hover:text-ocean-600 transition">台北五大水系</a>
+                <a href="#resources" class="px-3 py-2 rounded-xl text-sm font-bold text-slate-600 hover:bg-ocean-50 hover:text-ocean-600 transition">影音與地圖庫</a>
+                <a href="#planner" class="px-4 py-2 rounded-xl text-sm font-bold bg-sun-400 hover:bg-sun-500 text-slate-900 shadow-sm transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-pen-nib"></i> 企劃小幫手
+                </a>
+            </div>
+
+            <a href="#planner" class="md:hidden px-3 py-2 rounded-xl text-xs font-bold bg-sun-400 text-slate-900 shadow-sm">
+                <i class="fa-solid fa-pen-nib mr-1"></i>寫企劃
+            </a>
+        </div>
+    </nav>
+
+    <!-- 1. 頂部探索橫幅 -->
+    <header id="mission" class="relative bg-gradient-to-br from-ocean-800 via-ocean-700 to-canal-700 text-white pt-10 pb-20 px-4 sm:px-6 overflow-hidden">
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-80 h-80 rounded-full bg-white/5 blur-2xl pointer-events-none"></div>
+        <div class="absolute bottom-10 left-10 w-64 h-64 rounded-full bg-canal-400/10 blur-xl pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/25 text-sun-300 text-xs sm:text-sm font-bold mb-5">
+                <i class="fa-solid fa-award"></i>
+                <span>台北市國小 4～6 年級河流小偵探專屬任務手冊</span>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 space-y-5">
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black leading-tight tracking-tight">
+                        第八屆廣達游智盃<br>
+                        <span class="text-sun-300">《與我「河」關？》</span><br class="sm:hidden">台北水系探索基地
+                    </h1>
+                    
+                    <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-5 sm:p-6 shadow-lg">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-11 h-11 rounded-2xl bg-sun-400 text-slate-900 flex items-center justify-center shrink-0 mt-0.5 shadow">
+                                <i class="fa-solid fa-bullhorn text-xl"></i>
+                            </div>
+                            <div>
+                                <h2 class="text-lg font-extrabold text-sun-300 mb-1.5">🕵️‍♂️ 任務簡報：化身「河流大使」！</h2>
+                                <p class="text-sm sm:text-base text-ocean-50 leading-relaxed">
+                                    請與隊友（2人一隊）挑選一條真實存在於台北的<strong class="text-white underline decoration-sun-400 decoration-2 underline-offset-4">河流、溪流或水圳</strong>進行觀察與探究！發掘它的歷史變遷、生態夥伴或環境故事，並用 <span class="px-2 py-0.5 rounded bg-ocean-900/60 font-bold text-sun-300">Scratch 3.0</span> 或 <span class="px-2 py-0.5 rounded bg-ocean-900/60 font-bold text-sun-300">Qblock</span> 創作出專屬的<strong>「動畫」</strong>或<strong>「遊戲」</strong>作品！
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 競賽時程資訊卡 -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white text-slate-800 rounded-3xl p-5 sm:p-6 shadow-xl border-4 border-ocean-200/60">
+                        <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
+                            <h3 class="font-black text-base sm:text-lg text-ocean-800 flex items-center gap-2">
+                                <i class="fa-solid fa-calendar-check text-ocean-500"></i> 競賽重要時程
+                            </h3>
+                            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-sun-100 text-sun-700">115-116學年度</span>
+                        </div>
+
+                        <div class="space-y-3.5">
+                            <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-ocean-50 border border-ocean-200">
+                                <div class="w-11 h-11 rounded-xl bg-ocean-600 text-white flex flex-col items-center justify-center shrink-0 font-black text-xs leading-tight">
+                                    <span>STEP</span>
+                                    <span class="text-base">01</span>
+                                </div>
+                                <div class="flex-1">
+                                    <div class="flex items-center justify-between">
+                                        <span class="font-extrabold text-slate-800 text-sm sm:text-base">初賽收件截止日</span>
+                                        <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-rose-100 text-rose-700">務必準時</span>
+                                    </div>
+                                    <p class="text-xs sm:text-sm font-bold text-ocean-700 mt-0.5">115/12/1（二）～ 116/1/24（日）</p>
+                                    <p class="text-[11px] text-slate-500 mt-0.5">填寫線上報名表單＋寄送作品電子檔</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-canal-50 border border-canal-200">
+                                <div class="w-11 h-11 rounded-xl bg-canal-600 text-white flex flex-col items-center justify-center shrink-0 font-black text-xs leading-tight">
+                                    <span>STEP</span>
+                                    <span class="text-base">02</span>
+                                </div>
+                                <div class="flex-1">
+                                    <span class="font-extrabold text-slate-800 text-sm sm:text-base">公布決賽晉級名單</span>
+                                    <p class="text-xs sm:text-sm font-bold text-canal-700 mt-0.5">116/2/26（五）</p>
+                                    <p class="text-[11px] text-slate-500 mt-0.5">公告於廣達文教基金會官方網站</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-sun-50 border border-sun-300">
+                                <div class="w-11 h-11 rounded-xl bg-sun-500 text-white flex flex-col items-center justify-center shrink-0 font-black text-xs leading-tight">
+                                    <span>FINAL</span>
+                                    <span class="text-base">03</span>
+                                </div>
+                                <div class="flex-1">
+                                    <span class="font-extrabold text-slate-800 text-sm sm:text-base">決賽「達文西挑戰」</span>
+                                    <p class="text-xs sm:text-sm font-bold text-sun-700 mt-0.5">116/4/17（六）＠國立臺灣科學教育館</p>
+                                    <p class="text-[11px] text-slate-600 mt-0.5">現場實作與發表迷你黑客松</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 底部波浪裝飾 -->
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+            <svg class="relative block w-full h-8 sm:h-12" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,119.38,192.39,105.7,236.75,95.84,279.1,71.49,321.39,56.44Z" fill="#f8faf6"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- 主要內容區 -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 py-8 space-y-16">
+
+        <!-- 2. 台北市 5 大水系探索區 -->
+        <section id="rivers" class="scroll-mt-20">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="inline-block px-3 py-1 rounded-full bg-ocean-100 text-ocean-700 font-bold text-xs mb-2">
+                    <i class="fa-solid fa-map-location-dot mr-1"></i> STEP 1：尋找你的主場河流
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-black text-slate-800">台北市 5 大水系探索區</h2>
+                <p class="text-sm sm:text-base text-slate-600 mt-2">點選學校所在的「行政區」，看看哪一條河流或水圳就流經你們家與學校附近！</p>
+            </div>
+
+            <!-- 行政區篩選按鈕 -->
+            <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 mb-8" id="district-filters">
+                <button type="button" data-filter="all" class="filter-btn px-4 py-2.5 rounded-2xl text-sm font-bold bg-ocean-600 text-white shadow-md transition cursor-pointer">
+                    🌊 全部區域 (5)
+                </button>
+                <button type="button" data-filter="wenshan_daan" class="filter-btn px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-ocean-400 hover:bg-ocean-50 transition cursor-pointer">
+                    📍 文山 / 大安 / 信義 / 松山
+                </button>
+                <button type="button" data-filter="neihu_zhongshan" class="filter-btn px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-ocean-400 hover:bg-ocean-50 transition cursor-pointer">
+                    📍 南港 / 內湖 / 中山
+                </button>
+                <button type="button" data-filter="shilin_beitou" class="filter-btn px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-ocean-400 hover:bg-ocean-50 transition cursor-pointer">
+                    📍 士林 / 北投
+                </button>
+                <button type="button" data-filter="wanhua_datong" class="filter-btn px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-ocean-400 hover:bg-ocean-50 transition cursor-pointer">
+                    📍 萬華 / 大同
+                </button>
+            </div>
+
+            <!-- 水系卡片展示區 -->
+            <div id="river-cards-container" class="grid grid-cols-1 gap-6"></div>
+        </section>
+
+        <!-- 3. 精選影音與歷史地圖資源區 -->
+        <section id="resources" class="scroll-mt-20">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="inline-block px-3 py-1 rounded-full bg-canal-100 text-canal-700 font-bold text-xs mb-2">
+                    <i class="fa-solid fa-magnifying-glass mr-1"></i> STEP 2：蒐集線索與背景知識
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-black text-slate-800">精選影音與歷史地圖資源區</h2>
+                <p class="text-sm sm:text-base text-slate-600 mt-2">點擊下方精選短片與百年地圖工具（新分頁開啟），快速建立對台北河川的畫面感！</p>
+            </div>
+
+            <!-- YouTube 影片資源 -->
+            <div class="mb-10">
+                <h3 class="text-lg sm:text-xl font-black text-slate-800 mb-4 flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-lg bg-rose-100 text-rose-600 flex items-center justify-center">
+                        <i class="fa-brands fa-youtube"></i>
+                    </span>
+                    精選河川探索短片
+                </h3>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <!-- 影片 1 -->
+                    <div class="detective-card bg-white rounded-3xl p-5 sm:p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-2.5 py-1 rounded-lg bg-ocean-100 text-ocean-800 text-xs font-extrabold">生態視角・擬人化啟發</span>
+                                <span class="text-xs font-bold text-slate-400"><i class="fa-regular fa-clock mr-1"></i>建議觀看前15分鐘</span>
+                            </div>
+                            <h4 class="text-lg font-black text-slate-800 mb-1">《一個河生物的告白》紀錄片</h4>
+                            <p class="text-xs font-bold text-slate-500 mb-3">出品頻道：天下雜誌 CSR</p>
+                            <div class="bg-sun-50 border border-sun-200 rounded-2xl p-3.5 mb-4">
+                                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                    <strong class="text-sun-700"><i class="fa-solid fa-lightbulb mr-1"></i>小偵探觀察提示：</strong>
+                                    影片用「河裡的生物」第一人稱開口說話，探討淡水河與人類的共生關係，非常適合啟發你用「魚或水鳥」當作程式主角！
+                                </p>
+                            </div>
+                        </div>
+                        <a href="https://www.youtube.com/watch?v=DYfVYO_eWP4" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm text-center shadow-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-play"></i> 前往 YouTube 觀看影片 <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+
+                    <!-- 影片 2 -->
+                    <div class="detective-card bg-white rounded-3xl p-5 sm:p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-2.5 py-1 rounded-lg bg-canal-100 text-canal-800 text-xs font-extrabold">基隆河必看・地貌變遷</span>
+                                <span class="text-xs font-bold text-slate-400"><i class="fa-solid fa-map mr-1"></i>古今地圖疊合</span>
+                            </div>
+                            <h4 class="text-lg font-black text-slate-800 mb-1">《大直地區以前是河道？基隆河截彎取直計畫！》</h4>
+                            <p class="text-xs font-bold text-slate-500 mb-3">出品頻道：台灣解碼中</p>
+                            <div class="bg-sun-50 border border-sun-200 rounded-2xl p-3.5 mb-4">
+                                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                    <strong class="text-sun-700"><i class="fa-solid fa-lightbulb mr-1"></i>小偵探觀察提示：</strong>
+                                    動畫圖解超清晰！看看基隆河如何從彎曲變得筆直，今天的大直與內湖科學園區，以前竟然全部都在水面下！
+                                </p>
+                            </div>
+                        </div>
+                        <a href="https://www.youtube.com/watch?v=5WJUKWRIlTo" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm text-center shadow-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-play"></i> 前往 YouTube 觀看影片 <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+
+                    <!-- 影片 3 -->
+                    <div class="detective-card bg-white rounded-3xl p-5 sm:p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800 text-xs font-extrabold">歷史故事・先民水利智慧</span>
+                                <span class="text-xs font-bold text-slate-400"><i class="fa-solid fa-bolt mr-1"></i>節奏明快好懂</span>
+                            </div>
+                            <h4 class="text-lg font-black text-slate-800 mb-1">《水圳與台灣－為什麼台灣要蓋這些水圳》</h4>
+                            <p class="text-xs font-bold text-slate-500 mb-3">出品頻道：cheap</p>
+                            <div class="bg-sun-50 border border-sun-200 rounded-2xl p-3.5 mb-4">
+                                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                    <strong class="text-sun-700"><i class="fa-solid fa-lightbulb mr-1"></i>小偵探觀察提示：</strong>
+                                    聽聽清代郭錫瑠父子開鑿<strong>瑠公圳</strong>的艱辛與智慧，很適合用來設計「歷史時空穿越」或「水圳工程闖關遊戲」！
+                                </p>
+                            </div>
+                        </div>
+                        <a href="https://www.youtube.com/watch?v=6DhaYd2mQUw" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm text-center shadow-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-play"></i> 前往 YouTube 觀看影片 <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+
+                    <!-- 影片 4 -->
+                    <div class="detective-card bg-white rounded-3xl p-5 sm:p-6 border border-slate-200 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-2.5 py-1 rounded-lg bg-purple-100 text-purple-800 text-xs font-extrabold">國小課綱動畫・4分鐘速懂</span>
+                                <span class="text-xs font-bold text-slate-400"><i class="fa-regular fa-clock mr-1"></i>片長約 4 分鐘</span>
+                            </div>
+                            <h4 class="text-lg font-black text-slate-800 mb-1">《翰林國小歷史 瑠公圳》</h4>
+                            <p class="text-xs font-bold text-slate-500 mb-3">出品頻道：國小課綱延伸動畫</p>
+                            <div class="bg-sun-50 border border-sun-200 rounded-2xl p-3.5 mb-4">
+                                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                    <strong class="text-sun-700"><i class="fa-solid fa-lightbulb mr-1"></i>小偵探觀察提示：</strong>
+                                    專為國小學童設計的短動畫！快速抓出瑠公圳從新店碧潭流到松山的空間路線概念。
+                                </p>
+                            </div>
+                        </div>
+                        <a href="https://www.youtube.com/watch?v=OgDgYfZjsgs" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm text-center shadow-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-play"></i> 前往 YouTube 觀看影片 <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 互動地圖與官方資料庫 -->
+            <div>
+                <h3 class="text-lg sm:text-xl font-black text-slate-800 mb-4 flex items-center gap-2">
+                    <span class="w-8 h-8 rounded-lg bg-ocean-100 text-ocean-600 flex items-center justify-center">
+                        <i class="fa-solid fa-toolbox"></i>
+                    </span>
+                    互動地圖與在地資料庫
+                </h3>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <!-- 工具 1：台灣百年歷史地圖 -->
+                    <div class="bg-gradient-to-br from-ocean-50 to-white rounded-3xl p-6 border-2 border-ocean-200 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-12 h-12 rounded-2xl bg-ocean-600 text-white flex items-center justify-center text-xl shadow">
+                                    <i class="fa-solid fa-clock-rotate-left"></i>
+                                </div>
+                                <div>
+                                    <span class="text-xs font-bold text-ocean-600">中研院數位文化中心</span>
+                                    <h4 class="text-lg font-black text-slate-800">台灣百年歷史地圖</h4>
+                                </div>
+                            </div>
+                            <div class="bg-white rounded-2xl p-4 border border-ocean-100 mb-4 text-xs sm:text-sm text-slate-700 space-y-1.5">
+                                <p class="font-bold text-ocean-800">🎯 偵探操作任務：</p>
+                                <p>1. 搜尋輸入<strong>「你們國小的名稱或地址」</strong>。</p>
+                                <p>2. 切換圖層為<strong>「1904 年臺灣堡圖」</strong>並調整透明度。</p>
+                                <p>3. 看看一百年前，你們學校旁邊是不是一條河或水圳！</p>
+                            </div>
+                        </div>
+                        <a href="https://gissrv4.sinica.edu.tw/gis/twhgis/" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-2xl bg-ocean-600 hover:bg-ocean-700 text-white font-bold text-sm text-center shadow-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-map"></i> 開啟台灣百年歷史地圖 <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+
+                    <!-- 工具 2：戀戀水綠 臺北水利 -->
+                    <div class="bg-gradient-to-br from-canal-50 to-white rounded-3xl p-6 border-2 border-canal-200 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-12 h-12 rounded-2xl bg-canal-600 text-white flex items-center justify-center text-xl shadow">
+                                    <i class="fa-solid fa-water"></i>
+                                </div>
+                                <div>
+                                    <span class="text-xs font-bold text-canal-600">臺北市政府工務局水利工程處</span>
+                                    <h4 class="text-lg font-black text-slate-800">戀戀水綠 臺北水利</h4>
+                                </div>
+                            </div>
+                            <div class="bg-white rounded-2xl p-4 border border-canal-100 mb-4 text-xs sm:text-sm text-slate-700 space-y-1.5">
+                                <p class="font-bold text-canal-800">🎯 偵探操作任務：</p>
+                                <p>1. 查詢離學校最近的<strong>「河濱公園」</strong>生態導覽介紹。</p>
+                                <p>2. 認識河岸邊的<strong>「疏散門（水門）」</strong>與防洪整治歷程。</p>
+                                <p>3. 記錄正確的動植物名稱，放進你們的作品簡介中！</p>
+                            </div>
+                        </div>
+                        <a href="https://www.heo.gov.taipei/" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-2xl bg-canal-600 hover:bg-canal-700 text-white font-bold text-sm text-center shadow-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-leaf"></i> 前往戀戀水綠 臺北水利 <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 河流大使企劃小幫手（嚴格維持 1～8 唯一編號，絕無重複） -->
+        <section id="planner" class="scroll-mt-20">
+            <div class="bg-white rounded-3xl shadow-xl border-4 border-sun-300 overflow-hidden">
+                <!-- 區塊標題列 -->
+                <div class="bg-gradient-to-r from-sun-400 via-amber-400 to-sun-300 px-6 py-5 sm:px-8 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-slate-900 text-sun-300 font-bold text-xs mb-1">
+                            STEP 3：動手規劃作品藍圖
+                        </span>
+                        <h2 class="text-xl sm:text-2xl font-black text-slate-900 flex items-center gap-2">
+                            <i class="fa-solid fa-clipboard-list"></i> 河流大使企劃小幫手
+                        </h2>
+                    </div>
+                    <p class="text-xs sm:text-sm font-bold text-slate-800 bg-white/70 px-3 py-1.5 rounded-xl">
+                        依序填寫 1～8 項企劃，即可一鍵寫入老師的 Google 試算表！
+                    </p>
+                </div>
+
+                <!-- 綠色雲端連線狀態列（已內建預設網址，免設定） -->
+                <div class="bg-canal-50 border-b border-canal-200 px-6 py-3 sm:px-8 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm">
+                    <div class="flex items-center gap-2">
+                        <span class="w-3 h-3 rounded-full bg-canal-500 animate-pulse"></span>
+                        <span class="font-extrabold text-canal-800">已連線至老師的雲端試算表（免設定）</span>
+                    </div>
+                    <span class="text-xs font-bold text-canal-700 bg-white px-3 py-1 rounded-xl border border-canal-200 self-start sm:self-auto">
+                        <i class="fa-solid fa-cloud-check mr-1"></i> 填寫完成後點擊右側按鈕即可直接寫入分頁
+                    </span>
+                </div>
+
+                <div class="p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+                    <!-- 左側：唯一一組、依序編號 1 到 8 的填寫表單 -->
+                    <form id="planner-form" class="lg:col-span-6 space-y-5">
+                        
+                        <!-- 1. 探索台北水系 -->
+                        <div>
+                            <label for="river-select" class="block text-sm font-extrabold text-slate-800 mb-1.5">
+                                1. 探索台北水系 <span class="text-rose-500">*</span>
+                            </label>
+                            <select id="river-select" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-ocean-500 focus:ring-2 focus:ring-ocean-200 outline-none text-sm font-bold text-slate-700 bg-white">
+                                <option value="瑠公圳（城市裡的隱形動脈）">瑠公圳（城市裡的隱形動脈）</option>
+                                <option value="基隆河（被人類改變形狀的河）">基隆河（被人類改變形狀的河）</option>
+                                <option value="景美溪（生態復育與親水日常）">景美溪（生態復育與親水日常）</option>
+                                <option value="外雙溪與內雙溪（從山林到都市的縮影）">外雙溪與內雙溪（從山林到都市的縮影）</option>
+                                <option value="淡水河與社子島濕地（台北的母親河與濕地生態）">淡水河與社子島濕地（台北的母親河與濕地生態）</option>
+                                <option value="其他台北在地溪流/水圳">其他台北在地溪流/水圳</option>
+                            </select>
+                        </div>
+
+                        <!-- 2. 參賽組別與創作工具 -->
+                        <div>
+                            <label for="category-tool-select" class="block text-sm font-extrabold text-slate-800 mb-1.5">
+                                2. 參賽組別與創作工具 <span class="text-rose-500">*</span>
+                            </label>
+                            <select id="category-tool-select" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-ocean-500 focus:ring-2 focus:ring-ocean-200 outline-none text-sm font-bold text-slate-700 bg-white">
+                                <option value="【動畫組】｜使用 Scratch 3.0 創作">🎬 【動畫組】｜使用 Scratch 3.0 創作</option>
+                                <option value="【動畫組】｜使用 Qblock 創作">🎬 【動畫組】｜使用 Qblock 創作</option>
+                                <option value="【遊戲組】｜使用 Scratch 3.0 創作">🎮 【遊戲組】｜使用 Scratch 3.0 創作</option>
+                                <option value="【遊戲組】｜使用 Qblock 創作">🎮 【遊戲組】｜使用 Qblock 創作</option>
+                            </select>
+                        </div>
+
+                        <!-- 3. 河流大使隊伍名稱 -->
+                        <div>
+                            <label for="team-name" class="block text-sm font-extrabold text-slate-800 mb-1.5">
+                                3. 河流大使隊伍名稱 <span class="text-rose-600">*（將作為 Google Sheet 分頁名稱）</span>
+                            </label>
+                            <input type="text" id="team-name" value="小小護河隊" placeholder="例如：小小護河隊" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-ocean-500 focus:ring-2 focus:ring-ocean-200 outline-none text-sm font-bold text-slate-800">
+                        </div>
+
+                        <!-- 4. 隊員姓名與年級 -->
+                        <div>
+                            <label for="team-members" class="block text-sm font-extrabold text-slate-800 mb-1.5">
+                                4. 隊員姓名與年級 <span class="text-rose-500">*</span>
+                            </label>
+                            <input type="text" id="team-members" placeholder="例如：王小明、陳小華（五年級）" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-ocean-500 focus:ring-2 focus:ring-ocean-200 outline-none text-sm">
+                        </div>
+
+                        <!-- 5. 作品暫定名稱 -->
+                        <div>
+                            <label for="project-title" class="block text-sm font-extrabold text-slate-800 mb-1.5">
+                                5. 作品暫定名稱 <span class="text-rose-500">*</span>
+                            </label>
+                            <input type="text" id="project-title" placeholder="例如：夜鷺偵探的河岸大冒險" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-ocean-500 focus:ring-2 focus:ring-ocean-200 outline-none text-sm">
+                        </div>
+
+                        <!-- 6. 核心探究主軸 -->
+                        <div>
+                            <span class="block text-sm font-extrabold text-slate-800 mb-1.5">
+                                6. 核心探究主軸（可多選）
+                            </span>
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                                <label class="cursor-pointer">
+                                    <input type="checkbox" name="theme" value="歷史變遷" checked class="peer sr-only">
+                                    <div class="py-2 px-2 rounded-xl border border-slate-200 text-center text-xs sm:text-sm font-bold text-slate-600 peer-checked:border-ocean-500 peer-checked:bg-ocean-600 peer-checked:text-white transition">
+                                        📜 歷史變遷
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="checkbox" name="theme" value="生態觀察" class="peer sr-only">
+                                    <div class="py-2 px-2 rounded-xl border border-slate-200 text-center text-xs sm:text-sm font-bold text-slate-600 peer-checked:border-canal-500 peer-checked:bg-canal-600 peer-checked:text-white transition">
+                                        🦆 生態觀察
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="checkbox" name="theme" value="人河共生" class="peer sr-only">
+                                    <div class="py-2 px-2 rounded-xl border border-slate-200 text-center text-xs sm:text-sm font-bold text-slate-600 peer-checked:border-amber-500 peer-checked:bg-amber-500 peer-checked:text-white transition">
+                                        🤝 人河共生
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="checkbox" name="theme" value="未來展望" class="peer sr-only">
+                                    <div class="py-2 px-2 rounded-xl border border-slate-200 text-center text-xs sm:text-sm font-bold text-slate-600 peer-checked:border-indigo-500 peer-checked:bg-indigo-600 peer-checked:text-white transition">
+                                        🌱 未來展望
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- 7. 故事與互動設計 -->
+                        <div>
+                            <label for="idea-input" class="block text-sm font-extrabold text-slate-800 mb-1.5">
+                                7. 故事與互動設計（輸入初步故事或關卡點子）
+                            </label>
+                            <textarea id="idea-input" rows="3" placeholder="例如：主角是一隻住在景美溪的夜鷺，牠要躲開垃圾與外來種花羅漢，尋找乾淨的淺灘捕魚..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-ocean-500 focus:ring-2 focus:ring-ocean-200 outline-none text-sm leading-relaxed"></textarea>
+                        </div>
+
+                        <!-- 8. 分幕劇情腳本 -->
+                        <div class="pt-3 border-t-2 border-dashed border-slate-200 space-y-3">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                                <span class="text-sm font-black text-ocean-800 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-film text-ocean-600"></i> 8. 分幕劇情腳本（可自由編輯修改）
+                                </span>
+                                <button type="button" id="generate-scenes-btn" class="px-3.5 py-2 rounded-xl bg-gradient-to-r from-ocean-600 to-indigo-600 hover:from-ocean-700 hover:to-indigo-700 text-white font-extrabold text-xs shadow-sm hover:shadow transition flex items-center justify-center gap-1.5 cursor-pointer">
+                                    <span>✨ 根據第 7 項故事點子生成 4 幕劇情初稿</span>
+                                </button>
+                            </div>
+                            <p class="text-xs text-slate-500">
+                                按下上方按鈕即可自動排出 4 幕劇本初稿與程式積木提示，你也可以直接在下方 4 個方框裡修改內容！
+                            </p>
+
+                            <div class="space-y-3">
+                                <!-- 第1幕 -->
+                                <div class="bg-ocean-50/70 border border-ocean-200 rounded-2xl p-3.5">
+                                    <label for="scene-1" class="block text-xs font-black text-ocean-800 mb-1.5">
+                                        🎬 第1幕分幕劇情（開場與角色登場）
+                                    </label>
+                                    <textarea id="scene-1" rows="3" class="w-full px-3 py-2 rounded-xl border border-ocean-200 bg-white focus:border-ocean-500 focus:ring-2 focus:ring-ocean-200 outline-none text-xs sm:text-sm leading-relaxed text-slate-700"></textarea>
+                                </div>
+
+                                <!-- 第2幕 -->
+                                <div class="bg-canal-50/70 border border-canal-200 rounded-2xl p-3.5">
+                                    <label for="scene-2" class="block text-xs font-black text-canal-800 mb-1.5">
+                                        🔍 第2幕分幕劇情（發現問題與探索過程）
+                                    </label>
+                                    <textarea id="scene-2" rows="3" class="w-full px-3 py-2 rounded-xl border border-canal-200 bg-white focus:border-canal-500 focus:ring-2 focus:ring-canal-200 outline-none text-xs sm:text-sm leading-relaxed text-slate-700"></textarea>
+                                </div>
+
+                                <!-- 第3幕 -->
+                                <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-3.5">
+                                    <label for="scene-3" class="block text-xs font-black text-amber-800 mb-1.5">
+                                        ⚡ 第3幕分幕劇情（關鍵轉折／互動闖關核心）
+                                    </label>
+                                    <textarea id="scene-3" rows="3" class="w-full px-3 py-2 rounded-xl border border-amber-200 bg-white focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-xs sm:text-sm leading-relaxed text-slate-700"></textarea>
+                                </div>
+
+                                <!-- 第4幕 -->
+                                <div class="bg-indigo-50/70 border border-indigo-200 rounded-2xl p-3.5">
+                                    <label for="scene-4" class="block text-xs font-black text-indigo-800 mb-1.5">
+                                        🌱 第4幕分幕劇情（行動呼籲與未來展望）
+                                    </label>
+                                    <textarea id="scene-4" rows="3" class="w-full px-3 py-2 rounded-xl border border-indigo-200 bg-white focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none text-xs sm:text-sm leading-relaxed text-slate-700"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+
+                    <!-- 右側：Google Sheet 兩欄式即時預覽與送出區 -->
+                    <div class="lg:col-span-6 flex flex-col justify-between">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                                <span class="text-sm font-extrabold text-slate-800 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-table text-canal-600"></i> Google Sheet 兩欄式即時預覽
+                                </span>
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-canal-100 text-canal-800 text-xs font-extrabold border border-canal-300">
+                                    <i class="fa-regular fa-folder-open"></i> 目標分頁名稱：<span id="preview-tab-name">小小護河隊</span>
+                                </span>
+                            </div>
+
+                            <!-- 模擬 Google Sheet 兩欄式表格 -->
+                            <div class="bg-white border-2 border-canal-300 rounded-2xl overflow-hidden shadow-sm">
+                                <div class="bg-canal-600 text-white text-xs font-bold grid grid-cols-12 border-b border-canal-700">
+                                    <div class="col-span-4 px-3 py-2.5 border-r border-canal-500">Column A（項目名稱）</div>
+                                    <div class="col-span-8 px-3 py-2.5">Column B（填寫內容）</div>
+                                </div>
+                                <div id="sheet-preview-body" class="divide-y divide-slate-200 text-xs sm:text-sm max-h-[680px] overflow-y-auto">
+                                    <!-- 由 JS 動態渲染唯一 11 列資料 -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 送出與備援操作按鈕區 -->
+                        <div class="mt-6 space-y-3">
+                            <button type="button" id="save-sheet-btn" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-canal-600 to-ocean-600 hover:from-canal-700 hover:to-ocean-700 text-white font-black text-base sm:text-lg shadow-md hover:shadow-lg transition flex items-center justify-center gap-2 cursor-pointer">
+                                <span>🚀 儲存至 Google 試算表</span>
+                            </button>
+
+                            <!-- 狀態回饋提示區 -->
+                            <div id="submit-status-box" class="hidden rounded-2xl p-3.5 text-xs sm:text-sm font-bold border"></div>
+
+                            <!-- 備援按鈕列 -->
+                            <div class="grid grid-cols-2 gap-2.5">
+                                <button type="button" id="copy-text-btn" class="py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs transition flex items-center justify-center gap-1.5 cursor-pointer border border-slate-300">
+                                    <i class="fa-regular fa-copy text-ocean-600"></i> 複製兩欄文字
+                                </button>
+                                <button type="button" id="download-csv-btn" class="py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs transition flex items-center justify-center gap-1.5 cursor-pointer border border-slate-300">
+                                    <i class="fa-solid fa-file-csv text-canal-600"></i> 下載 CSV 備份
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 頁尾資訊 -->
+    <footer class="bg-slate-900 text-slate-400 py-8 px-4 sm:px-6 mt-12">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+            <div class="flex items-center gap-2 text-white font-bold">
+                <i class="fa-solid fa-compass text-sun-400"></i>
+                <span>第八屆（116年）廣達游智盃創意程式競賽｜與我「河」關？</span>
+            </div>
+            <p class="text-center sm:text-right">
+                專為台北市國小四至六年級學生備賽探究設計・祝各位河流小偵探順利前進科教館決賽！
+            </p>
+        </div>
+    </footer>
+
+    <!-- 自訂提示訊息框（取代 alert） -->
+    <div id="toast-message" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-slate-700 flex items-center gap-3 text-sm font-bold">
+            <span class="w-7 h-7 rounded-full bg-canal-500 text-white flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-check"></i>
+            </span>
+            <span id="toast-text">已完成操作！</span>
+        </div>
+    </div>
+
+    <!-- JavaScript 核心邏輯 -->
+    <script>
+        // 預設硬編碼連線網址（免設定、不彈窗，直接寫入老師的 Google 試算表）
+        const DEFAULT_GAS_URL = "https://script.google.com/macros/s/AKfycbyBIhL3U8ZbTHGrTCjvHTNSx0SYfg4ledTGVGypRgcwl28QKjLvVmJmk05hEAPyuUUO/exec";
+
+        // 台北市 5 大水系資料庫
+        const riversData = [
+            {
+                id: 'liugong',
+                name: '瑠公圳',
+                subtitle: '城市裡的隱形動脈',
+                districts: ['wenshan_daan'],
+                districtText: '文山區、大安區、信義區、松山區',
+                badgeColor: 'bg-amber-100 text-amber-800 border-amber-200',
+                icon: 'fa-archway',
+                iconBg: 'bg-amber-500',
+                highlights: [
+                    '<strong>古今變遷與消失的水路：</strong>清代由郭錫瑠父子開鑿，曾是灌溉整個台北盆地的生命線，後來隨都市發展加蓋變成馬路（如新生南路）與暗溝。',
+                    '<strong>把水找回來的復育行動：</strong>現在走過忠孝復興瑠公圳公園、溫州街或臺灣大學校園生態池，可以看到人們如何透過「水圳復育」讓清流重見天日！'
+                ],
+                animationIdea: '【時光機穿越劇】主角走過新生南路時穿越回 200 年前的清代，遇見正在開鑿水圳的郭錫瑠，對比「古早水圳灌溉」與「現代暗溝加蓋」的驚人變化。',
+                gameIdea: '【城市尋水大作戰】玩家扮演小水滴，在迷宮般的台北街道與地下暗溝中穿梭，避開廢水與水泥阻礙，成功抵達台大校園的生態復育池！'
+            },
+            {
+                id: 'keelung',
+                name: '基隆河',
+                subtitle: '被人類改變形狀的河',
+                districts: ['neihu_zhongshan', 'wenshan_daan', 'shilin_beitou'],
+                districtText: '南港區、內湖區、松山區、中山區、士林區',
+                badgeColor: 'bg-ocean-100 text-ocean-800 border-ocean-200',
+                icon: 'fa-route',
+                iconBg: 'bg-ocean-600',
+                highlights: [
+                    '<strong>防洪治水與河道大手術：</strong>過去的基隆河像蛇一樣極度彎曲，每逢颱風豪雨就嚴重淹水。1990 年代政府進行了著名的「截彎取直」工程。',
+                    '<strong>踩在舊河道上的秘密：</strong>透過對比老地圖與現代地圖會發現，現在熱鬧的大直重劃區、內湖科學園區、美堤河濱公園，以前全部都在河道裡面！'
+                ],
+                animationIdea: '【河道的變形記】由擬人化的「基隆河爺爺」訴說自己從彎彎曲曲愛發脾氣（淹水），到動完「截彎取直手術」後，如何與大直、內湖的新社區和平共處。',
+                gameIdea: '【小小水利工程師】模擬颱風來襲的防洪挑戰！玩家要在限時內規劃河道截彎取直、啟動抽水站與關閉疏散門，保護兩岸居民不淹水。'
+            },
+            {
+                id: 'jingmei',
+                name: '景美溪',
+                subtitle: '生態復育與親水日常',
+                districts: ['wenshan_daan'],
+                districtText: '文山區（木柵、景美一帶）',
+                badgeColor: 'bg-canal-100 text-canal-800 border-canal-200',
+                icon: 'fa-dove',
+                iconBg: 'bg-canal-600',
+                highlights: [
+                    '<strong>家門口的親水自行車道：</strong>景美溪沿岸擁有完善的河濱綠地與自行車道，許多文山區學校就在溪畔，是孩子每天放學運動、觀察自然的最佳教室。',
+                    '<strong>水鳥樂園與外來種危機：</strong>溪畔常能近距離看到白鷺鷥、夜鷺捕魚，但水下卻面臨強勢外來種魚類（如花羅漢、吳郭魚）排擠台灣原生魚類的生態挑戰。'
+                ],
+                animationIdea: '【夜鷺偵探的河岸日記】白天愛睡覺的夜鷺在黃昏醒來，沿著景美溪自行車道飛行，帶觀眾認識不同水鳥的捕魚絕招，並揭發外來種棄養危機。',
+                gameIdea: '【景美溪生態保衛戰】水下冒險遊戲！玩家操控台灣原生魚（如溪哥、台灣石𩼧），閃避兇猛的外來種花羅漢與魚鉤，並吃掉水中蚊蟲累積能量。'
+            },
+            {
+                id: 'waishuangxi',
+                name: '外雙溪與內雙溪',
+                subtitle: '從山林到都市的縮影',
+                districts: ['shilin_beitou'],
+                districtText: '士林區、北投區（可延伸磺港溪）',
+                badgeColor: 'bg-emerald-100 text-emerald-800 border-emerald-200',
+                icon: 'fa-mountain-sun',
+                iconBg: 'bg-emerald-600',
+                highlights: [
+                    '<strong>一條溪看盡上中下游變化：</strong>發源自陽明山國家公園清澈的山林，流經平等里古圳道、故宮博物院、雙溪公園，最後進入都市河濱匯入基隆河。',
+                    '<strong>水質與人類活動的考驗：</strong>比較上游清澈見底的溪水（有苦花魚、蜻蜓幼蟲）與下游都市段的水質變化，探討農業、觀光與家庭廢水對溪流的影響。'
+                ],
+                animationIdea: '【一滴水的奇幻漂流】一滴從陽明山落下的雨水，順著外雙溪一路向下旅行，途經古圳農田、故宮與都市大橋，記錄沿途水質與生物的變化。',
+                gameIdea: '【水質檢測小偵探】玩家在溪流的上、中、下游進行採樣闖關，根據出現的指標生物（如石蠶蛾、水蠆或紅蟲）判斷水質等級並清理污染源。'
+            },
+            {
+                id: 'tamsui',
+                name: '淡水河與社子島濕地',
+                subtitle: '台北的母親河與濕地生態',
+                districts: ['wanhua_datong', 'shilin_beitou'],
+                districtText: '萬華區、大同區、士林區',
+                badgeColor: 'bg-indigo-100 text-indigo-800 border-indigo-200',
+                icon: 'fa-crab',
+                iconBg: 'bg-indigo-600',
+                highlights: [
+                    '<strong>百年航運史與潮間帶寶庫：</strong>從大稻埕碼頭的茶葉帆船歷史、華江雁鴨自然公園，到淡水河與基隆河交會的「社子島濕地」，擁有豐富的紅樹林、招潮蟹與彈塗魚。',
+                    '<strong>鹹淡水交會與減塑行動：</strong>每天隨海水漲退潮呼吸的濕地，卻常卡住從市區水溝順流而下的一次性飲料杯與塑膠袋，非常適合探討「源頭減塑」。'
+                ],
+                animationIdea: '【招潮蟹的大稻埕時空旅行】一隻住在社子島濕地的弧邊招潮蟹，順著漲潮游到大稻埕碼頭，聽老船長講述百年前的繁華港口，呼籲大家減少一次性塑膠杯。',
+                gameIdea: '【濕地潮間帶淨灘大作戰】趁著退潮時間，玩家操控清潔船與志工在紅樹林間分類回收塑膠垃圾，同時要小心別踩到可愛的彈塗魚和招潮蟹洞穴！'
+            }
+        ];
+
+        // 渲染水系卡片
+        function renderRiverCards(filterDistrict = 'all') {
+            const container = document.getElementById('river-cards-container');
+            container.innerHTML = '';
+
+            const filteredRivers = filterDistrict === 'all' 
+                ? riversData 
+                : riversData.filter(river => river.districts.includes(filterDistrict));
+
+            filteredRivers.forEach((river, index) => {
+                const card = document.createElement('article');
+                card.className = 'detective-card bg-white rounded-3xl border border-slate-200 shadow-md overflow-hidden';
+                const fullRiverOption = `${river.name}（${river.subtitle}）`;
+                
+                card.innerHTML = `
+                    <div class="p-5 sm:p-7 border-b border-slate-100 bg-gradient-to-r from-slate-50 to-white">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                            <div class="flex items-start sm:items-center gap-4">
+                                <div class="w-14 h-14 rounded-2xl ${river.iconBg} text-white flex items-center justify-center text-2xl shadow-md shrink-0">
+                                    <i class="fa-solid ${river.icon}"></i>
+                                </div>
+                                <div>
+                                    <div class="flex flex-wrap items-center gap-2 mb-1">
+                                        <span class="text-xs font-black px-2.5 py-0.5 rounded-full border ${river.badgeColor}">
+                                            檔案 #0${index + 1}・${river.subtitle}
+                                        </span>
+                                    </div>
+                                    <h3 class="text-2xl font-black text-slate-800">${river.name}</h3>
+                                </div>
+                            </div>
+
+                            <div class="flex flex-col sm:flex-row md:flex-col items-start sm:items-center md:items-end gap-2">
+                                <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-ocean-50 border border-ocean-200 text-ocean-800 text-xs sm:text-sm font-bold">
+                                    <i class="fa-solid fa-location-dot text-ocean-600"></i>
+                                    <span>流經區域：${river.districtText}</span>
+                                </div>
+                                <button type="button" onclick="applyRiverToPlanner('${fullRiverOption}')" class="text-xs font-extrabold text-slate-900 bg-sun-300 hover:bg-sun-400 px-3.5 py-2 rounded-xl shadow-sm transition flex items-center gap-1.5 cursor-pointer">
+                                    <i class="fa-solid fa-circle-arrow-down"></i> 套用此水系至企劃表
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-5 sm:p-7 grid grid-cols-1 lg:grid-cols-12 gap-6">
+                        <div class="lg:col-span-5 space-y-3">
+                            <h4 class="text-sm font-black text-ocean-800 uppercase tracking-wider flex items-center gap-2">
+                                <i class="fa-solid fa-magnifying-glass-chart text-ocean-500"></i> 探究亮點
+                            </h4>
+                            <ul class="space-y-3 text-sm text-slate-700 leading-relaxed">
+                                ${river.highlights.map(item => `
+                                    <li class="flex items-start gap-2.5 bg-slate-50 p-3.5 rounded-2xl border border-slate-100">
+                                        <i class="fa-solid fa-droplet text-ocean-500 mt-1 shrink-0"></i>
+                                        <span>${item}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+
+                        <div class="lg:col-span-7 space-y-3">
+                            <h4 class="text-sm font-black text-canal-800 uppercase tracking-wider flex items-center gap-2">
+                                <i class="fa-solid fa-code text-canal-600"></i> Scratch / Qblock 創作點子
+                            </h4>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div class="bg-ocean-50/70 border border-ocean-200 rounded-2xl p-4">
+                                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-ocean-600 text-white text-xs font-extrabold mb-2.5">
+                                        <i class="fa-solid fa-film"></i> 動畫組點子
+                                    </span>
+                                    <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">${river.animationIdea}</p>
+                                </div>
+
+                                <div class="bg-canal-50/70 border border-canal-200 rounded-2xl p-4">
+                                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-canal-600 text-white text-xs font-extrabold mb-2.5">
+                                        <i class="fa-solid fa-gamepad"></i> 遊戲組點子
+                                    </span>
+                                    <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">${river.gameIdea}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        // 行政區篩選按鈕互動
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('bg-ocean-600', 'text-white', 'shadow-md');
+                    b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                });
+                btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                btn.classList.add('bg-ocean-600', 'text-white', 'shadow-md');
+
+                renderRiverCards(btn.getAttribute('data-filter'));
+            });
+        });
+
+        // 套用此水系至企劃表
+        function applyRiverToPlanner(riverFullName) {
+            const selectEl = document.getElementById('river-select');
+            const shortName = riverFullName.split('（')[0];
+            for (let i = 0; i < selectEl.options.length; i++) {
+                if (selectEl.options[i].value.includes(shortName)) {
+                    selectEl.selectedIndex = i;
+                    break;
+                }
+            }
+            generateStoryboardDraft(false);
+            updateSheetPreview();
+            document.getElementById('planner').scrollIntoView({ behavior: 'smooth' });
+            showToast(`已套用「${shortName}」至企劃表並更新劇本初稿！`);
+        }
+
+        // 智慧分幕劇情知識庫
+        const riverStoryTemplates = {
+            '瑠公圳': {
+                place1: '清代新店碧潭與台北農田水圳旁（或現代新生南路、台大校園水圳復育池）',
+                protagonist: '小水滴「阿圳」與穿越時空的國小偵探',
+                problem: '都市高樓與馬路覆蓋了原本清澈的水圳，許多人每天走過卻不知道腳下曾經有條灌溉台北的母親水圳，部分暗溝還面臨廢水污染。',
+                actionAnim: '主角啟動時光機對比「200年前先民開鑿瑠公圳灌溉稻田」與「現代暗溝加蓋」的畫面，並帶大家看見台大生態池如何把水找回來。',
+                actionGame: '玩家操控小水滴在台北街道與地下暗溝迷宮中前進，躲開油污與垃圾障礙，收集「歷史水圳拼圖」，成功抵達台大水圳復育池！',
+                blockGame: '使用「方向鍵控制移動」、「如果碰到黑色（污染）就扣生命值」、「廣播訊息切換下一關背景」'
+            },
+            '基隆河': {
+                place1: '1990年代以前彎彎曲曲的基隆河畔（大直與內湖舊河道）',
+                protagonist: '基隆河爺爺與小小水利工程師',
+                problem: '河道像蛇一樣極度彎曲，每逢颱風豪雨河水就宣洩不及造成嚴重淹水，兩岸居民非常苦惱。',
+                actionAnim: '基隆河爺爺展示古今地圖疊合，生動演繹「截彎取直工程」如何把河道變直，讓以前在水面下的大直與內湖變身成現代安全社區。',
+                actionGame: '颱風警報響起！玩家要在倒數計時內規劃河道截彎取直、點擊啟動抽水站並關閉疏散門，守護兩岸城市不淹水！',
+                blockGame: '使用「變數（倒數計時、水位高度）」、「點擊按鈕廣播『關閉水門』」、「當水位 < 安全線 切換勝利背景」'
+            },
+            '景美溪': {
+                place1: '文山區景美溪河濱自行車道與淺灘水草區',
+                protagonist: '夜鷺小偵探與台灣原生魚「溪哥」',
+                problem: '傍晚的溪畔雖然有許多水鳥與騎車的人，但水下卻出現兇猛的外來種（花羅漢、吳郭魚）與漂流垃圾，威脅原生魚類的家園。',
+                actionAnim: '夜鷺偵探沿著景美溪飛行巡邏，帶觀眾認識白鷺鷥與夜鷺的捕魚絕招，並揭發隨意棄養外來種魚類對生態造成的破壞。',
+                actionGame: '水下生態保衛戰！玩家控制台灣原生魚在景美溪中游動，閃避外來種花羅漢的追擊與塑膠袋，吃掉水中蚊蟲累積生態積分！',
+                blockGame: '使用「分身（建立外來種與垃圾分身隨機飄動）」、「碰到外來種廣播『扣血』」、「造型切換（游動動畫）」'
+            },
+            '外雙溪': {
+                place1: '陽明山國家公園清澈源頭、平等里古圳與故宮旁雙溪河畔',
+                protagonist: '山林小雨滴與水質檢測小偵探',
+                problem: '從陽明山上游清澈見底的溪水，一路流經農田、觀光區到都市下游，水質與水生昆蟲種類發生了明顯的變化。',
+                actionAnim: '一滴從陽明山落下的雨水順流而下，沿途拜訪上游的苦花魚與下游的都市河濱，用對比畫面說明人類活動如何影響水質。',
+                actionGame: '水質檢測大挑戰！玩家在上、中、下游採集水樣，根據出現的指標生物（石蠶蛾代表乾淨、紅蟲代表污染）選擇正確的水質等級並清理污染源！',
+                blockGame: '使用「詢問並等待（問答互動）」、「如果答案正確就增加『淨化分數』」、「切換造型顯示不同指標生物」'
+            },
+            '淡水河': {
+                place1: '大稻埕碼頭與淡水河、基隆河交會的社子島紅樹林濕地',
+                protagonist: '弧邊招潮蟹「大螯」與彈塗魚小跳',
+                problem: '每天隨海水漲退潮呼吸的紅樹林濕地，卻常卡住從市區水溝順流而下的一次性飲料杯與塑膠袋，讓招潮蟹差點無家可歸。',
+                actionAnim: '招潮蟹順著漲潮游到大稻埕碼頭，聽老船長講述百年前茶葉帆船的繁華歷史，並呼籲大家減少使用一次性塑膠杯。',
+                actionGame: '濕地潮間帶淨灘大作戰！趁著退潮時間，玩家操控志工在紅樹林間分類回收塑膠垃圾，同時要小心避開招潮蟹洞穴與彈塗魚！',
+                blockGame: '使用「滑鼠跟隨／拖曳垃圾到正確回收桶」、「計時器變數（退潮倒數60秒）」、「碰到招潮蟹發出提醒音效」'
+            }
+        };
+
+        // 根據第 7 項故事點子與上方選項，生成 4 幕劇情初稿
+        function generateStoryboardDraft(showNotification = true) {
+            const riverFull = document.getElementById('river-select').value;
+            const categoryTool = document.getElementById('category-tool-select').value;
+            const projectTitle = document.getElementById('project-title').value.trim() || '與我「河」關大冒險';
+            const checkedThemes = Array.from(document.querySelectorAll('input[name="theme"]:checked')).map(cb => cb.value);
+            const themeStr = checkedThemes.length > 0 ? checkedThemes.join('、') : '生態與環境保護';
+            const rawIdea = document.getElementById('idea-input').value.trim();
+
+            const isGame = categoryTool.includes('遊戲組');
+            const toolName = categoryTool.includes('Qblock') ? 'Qblock' : 'Scratch 3.0';
+
+            let tpl = {
+                place1: '台北在地溪流與河濱公園',
+                protagonist: '河流小偵探與河岸生物夥伴',
+                problem: '隨著都市發展，河流面臨垃圾污染、外來種入侵或人與河漸行漸遠的挑戰。',
+                actionAnim: '透過主角的親身經歷與古今對比，帶領觀眾看見河流面臨的危機與改變的契機。',
+                actionGame: '玩家操控主角在河道中閃避垃圾與污染源，收集守護徽章完成淨化任務！',
+                blockGame: '使用「方向鍵移動」、「分身產生障礙物」、「變數記錄分數與生命值」'
+            };
+
+            for (const key in riverStoryTemplates) {
+                if (riverFull.includes(key)) {
+                    tpl = riverStoryTemplates[key];
+                    break;
+                }
+            }
+
+            const studentStoryHook = rawIdea 
+                ? `【結合第7項故事點子】${rawIdea}` 
+                : `【建議設定】主角為「${tpl.protagonist}」，圍繞「${themeStr}」展開探索。`;
+
+            const scene1Text = 
+                `• 場景背景：${tpl.place1}，顯示作品名稱《${projectTitle}》。\n` +
+                `• 劇情與角色：${studentStoryHook}\n` +
+                `• ${toolName} 積木提示：使用「當綠旗被點擊」切換初始背景，讓主角滑行進場並用「說出...2秒」自我介紹${isGame ? '與說明遊戲規則' : '並引出主題'}。`;
+
+            const scene2Text = 
+                `• 場景背景：切換至河流受影響的區域（呈現「${themeStr}」的觀察重點）。\n` +
+                `• 劇情與探索：${tpl.problem} 主角在河邊發現異常線索，決定展開調查。\n` +
+                `• ${toolName} 積木提示：使用「廣播訊息（進入第2幕）」切換場景，搭配「切換造型」表現主角驚訝的表情與對話框說明原因。`;
+
+            const scene3Text = isGame
+                ? `• 場景背景：進入互動闖關關卡畫面（河道／水下／河岸地圖）。\n` +
+                  `• 核心玩法：${tpl.actionGame}${rawIdea ? `\n• 融入你的設計：將「${rawIdea.substring(0, 45)}${rawIdea.length > 45 ? '...' : ''}」設計成關鍵任務目標！` : ''}\n` +
+                  `• ${toolName} 積木提示：${tpl.blockGame}。`
+                : `• 場景背景：切換至關鍵對比畫面（過去 vs 現在，或問題解決的轉折點）。\n` +
+                  `• 核心劇情：${tpl.actionAnim}${rawIdea ? `\n• 融入你的設計：演出「${rawIdea.substring(0, 45)}${rawIdea.length > 45 ? '...' : ''}」的精彩情節！` : ''}\n` +
+                  `• ${toolName} 積木提示：使用「重複執行」製作角色移動與水波動畫，搭配「播放音效」與「等待秒數」控制對話節奏。`;
+
+            const scene4Text = 
+                `• 場景背景：恢復乾淨美麗、人與生物和諧共處的「${riverFull.split('（')[0]}」未來願景畫面。\n` +
+                `• 結局與呼籲：任務成功！主角向觀眾發出「與我河關」行動呼籲（例如：不亂丟垃圾、不隨意放生、愛護家鄉水圳），並顯示製作團隊名單。\n` +
+                `• ${toolName} 積木提示：廣播「結局畫面」，顯示過關感謝卡，並加上「全部停止」積木完美收尾。`;
+
+            document.getElementById('scene-1').value = scene1Text;
+            document.getElementById('scene-2').value = scene2Text;
+            document.getElementById('scene-3').value = scene3Text;
+            document.getElementById('scene-4').value = scene4Text;
+
+            updateSheetPreview();
+
+            if (showNotification) {
+                showToast('✨ 已根據第 7 項故事點子生成 4 幕劇情初稿！你可以直接在框框裡修改喔！');
+            }
+        }
+
+        // 取得右側 Google Sheet 兩欄式多列資料結構（唯一 11 列，絕無重複）
+        function getPlannerRowsData() {
+            const river = document.getElementById('river-select').value;
+            const categoryTool = document.getElementById('category-tool-select').value;
+            const teamName = document.getElementById('team-name').value.trim();
+            const teamMembers = document.getElementById('team-members').value.trim() || '（尚未填寫隊員姓名與年級）';
+            const projectTitle = document.getElementById('project-title').value.trim() || '（尚未填寫作品暫定名稱）';
+            
+            const checkedThemes = Array.from(document.querySelectorAll('input[name="theme"]:checked'))
+                .map(cb => cb.value);
+            const themeText = checkedThemes.length > 0 ? checkedThemes.join('、') : '（尚未勾選核心探究主軸）';
+            
+            const idea = document.getElementById('idea-input').value.trim() || '（尚未填寫故事與互動設計）';
+            const scene1 = document.getElementById('scene-1').value.trim() || '（尚未填寫第1幕分幕劇情）';
+            const scene2 = document.getElementById('scene-2').value.trim() || '（尚未填寫第2幕分幕劇情）';
+            const scene3 = document.getElementById('scene-3').value.trim() || '（尚未填寫第3幕分幕劇情）';
+            const scene4 = document.getElementById('scene-4').value.trim() || '（尚未填寫第4幕分幕劇情）';
+
+            // 嚴格對應規格要求的 11 列兩欄式資料
+            const rows = [
+                ['探索台北水系', river],
+                ['參賽組別與創作工具', categoryTool],
+                ['河流大使隊伍名稱', teamName || '（尚未填寫隊伍名稱）'],
+                ['隊員姓名與年級', teamMembers],
+                ['作品暫定名稱', projectTitle],
+                ['核心探究主軸', themeText],
+                ['故事與互動設計', idea],
+                ['第1幕分幕劇情', scene1],
+                ['第2幕分幕劇情', scene2],
+                ['第3幕分幕劇情', scene3],
+                ['第4幕分幕劇情', scene4]
+            ];
+
+            return { teamName, rows };
+        }
+
+        // 簡易 HTML 跳脫防止 XSS
+        function escapeHtml(str) {
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
+
+        // 即時更新右側 Google Sheet 兩欄式預覽表格
+        function updateSheetPreview() {
+            const { teamName, rows } = getPlannerRowsData();
+            const tabEl = document.getElementById('preview-tab-name');
+            if (tabEl) {
+                tabEl.textContent = teamName || '（請填寫第3項隊伍名稱）';
+            }
+
+            const tbody = document.getElementById('sheet-preview-body');
+            tbody.innerHTML = rows.map((row, idx) => `
+                <div class="grid grid-cols-12 ${idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/70'}">
+                    <div class="col-span-4 px-3 py-2.5 font-extrabold text-ocean-900 bg-ocean-50/60 border-r border-slate-200 break-words">
+                        ${escapeHtml(row[0])}
+                    </div>
+                    <div class="col-span-8 px-3 py-2.5 text-slate-700 whitespace-pre-line break-words leading-relaxed">
+                        ${escapeHtml(row[1])}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // 核心功能：POST 傳送至預設寫死的 DEFAULT_GAS_URL
+        document.getElementById('save-sheet-btn').addEventListener('click', async () => {
+            const { teamName, rows } = getPlannerRowsData();
+            const statusBox = document.getElementById('submit-status-box');
+
+            if (!teamName) {
+                showToast('⚠️ 請先填寫「3. 河流大使隊伍名稱」，才能建立專屬分頁喔！');
+                document.getElementById('team-name').focus();
+                return;
+            }
+
+            const btn = document.getElementById('save-sheet-btn');
+            const originalHtml = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>正在儲存至「${escapeHtml(teamName)}」分頁...</span>`;
+
+            statusBox.classList.remove('hidden', 'bg-canal-50', 'border-canal-300', 'text-canal-800', 'bg-rose-50', 'border-rose-300', 'text-rose-800');
+            statusBox.classList.add('bg-ocean-50', 'border-ocean-300', 'text-ocean-800');
+            statusBox.innerHTML = `<i class="fa-solid fa-cloud-arrow-up mr-1.5"></i> 正在將「${escapeHtml(teamName)}」的企劃資料傳送至 Google 試算表...`;
+
+            try {
+                await fetch(DEFAULT_GAS_URL, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: {
+                        'Content-Type': 'text/plain;charset=utf-8'
+                    },
+                    body: JSON.stringify({
+                        sheetName: teamName,
+                        teamName: teamName,
+                        rows: rows
+                    })
+                });
+
+                statusBox.classList.remove('bg-ocean-50', 'border-ocean-300', 'text-ocean-800');
+                statusBox.classList.add('bg-canal-50', 'border-canal-300', 'text-canal-800');
+                statusBox.innerHTML = `✅ <strong>儲存成功！</strong>已將「${escapeHtml(teamName)}」的 11 列企劃寫入老師的 Google 試算表分頁中！`;
+                showToast(`🎉 已成功寫入 Google 試算表分頁：【${teamName}】`);
+            } catch (error) {
+                console.error('傳送錯誤:', error);
+                statusBox.classList.remove('bg-ocean-50', 'border-ocean-300', 'text-ocean-800');
+                statusBox.classList.add('bg-rose-50', 'border-rose-300', 'text-rose-800');
+                statusBox.innerHTML = `❌ <strong>傳送未完成：</strong>請檢查網路連線，或先點擊下方「下載 CSV 備份」保存作品企劃。`;
+                showToast('❌ 傳送時發生網路問題，建議先下載 CSV 備份！');
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = originalHtml;
+            }
+        });
+
+        // 備援按鈕 1：複製兩欄文字
+        document.getElementById('copy-text-btn').addEventListener('click', () => {
+            const { teamName, rows } = getPlannerRowsData();
+            const textLines = [
+                `【Google Sheet 分頁名稱：${teamName || '未命名隊伍'}】`,
+                ...rows.map(r => `${r[0]}\t${r[1]}`)
+            ];
+            const temp = document.createElement('textarea');
+            temp.value = textLines.join('\n');
+            document.body.appendChild(temp);
+            temp.select();
+            temp.setSelectionRange(0, 99999);
+            try {
+                document.execCommand('copy');
+                showToast('已複製兩欄式企劃文字（可直接貼進試算表）！');
+            } catch (e) {
+                showToast('請手動選取內容進行複製喔！');
+            }
+            document.body.removeChild(temp);
+        });
+
+        // 備援按鈕 2：下載 CSV 備份
+        document.getElementById('download-csv-btn').addEventListener('click', () => {
+            const { teamName, rows } = getPlannerRowsData();
+            const safeName = (teamName || '河流大使企劃').replace(/[\\\/\?\*\[\]\:]/g, '_');
+            
+            let csvContent = '\uFEFF';
+            rows.forEach(row => {
+                const colA = `"${String(row[0]).replace(/"/g, '""')}"`;
+                const colB = `"${String(row[1]).replace(/"/g, '""')}"`;
+                csvContent += `${colA},${colB}\r\n`;
+            });
+
+            const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = `${safeName}_與我河關企劃.csv`;
+            link.click();
+            URL.revokeObjectURL(link.href);
+            showToast(`已下載「${safeName}_與我河關企劃.csv」備份檔！`);
+        });
+
+        // 自訂提示訊息框
+        function showToast(message) {
+            const toast = document.getElementById('toast-message');
+            const toastText = document.getElementById('toast-text');
+            toastText.textContent = message;
+            
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3500);
+        }
+
+        // 監聽表單所有欄位變動，即時更新右側預覽表格
+        document.getElementById('planner-form').addEventListener('input', updateSheetPreview);
+        document.getElementById('planner-form').addEventListener('change', updateSheetPreview);
+        document.getElementById('generate-scenes-btn').addEventListener('click', () => generateStoryboardDraft(true));
+
+        // 頁面載入初始化
+        window.addEventListener('DOMContentLoaded', () => {
+            renderRiverCards('all');
+            generateStoryboardDraft(false);
+            updateSheetPreview();
+        });
+    </script>
+</body>
+</html>
